@@ -12,5 +12,6 @@ public class Operators {
         System.out.println("Modulus: " + (a % b));
 	    System.out.println("Thanks for use");
 		System.out.println("============");
+		System.out.println("------");
     }
 }
