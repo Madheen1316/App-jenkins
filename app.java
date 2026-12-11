@@ -10,6 +10,7 @@ public class Operators {
         System.out.println("Multiplication: " + (a * b));
         System.out.println("Division: " + (a / b));
         System.out.println("Modulus: " + (a % b));
-	System.out.println("Thanks for use");
+	    System.out.println("Thanks for use");
+		System.out.println("============");
     }
 }
