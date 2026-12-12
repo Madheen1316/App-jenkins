@@ -1,5 +1,5 @@
 
-public class Operators {
+public class app {
     public static void main(String[] args) {
 
         int a = 10;
