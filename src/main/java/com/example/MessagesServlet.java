@@ -23,24 +23,28 @@ public class MessagesServlet extends HttpServlet {
             return;
         }
 
-        String username = (String) session.getAttribute("username");
-
         response.setContentType("text/html;charset=UTF-8");
 
-        response.getWriter().println("<html>");
-        response.getWriter().println("<head><title>Messages</title></head>");
-        response.getWriter().println("<body>");
+        response.getWriter().println("""
+            <html>
+            <head>
+                <title>Messages</title>
+            </head>
 
-        response.getWriter().println("<h1>Welcome " + username + "!</h1>");
-        response.getWriter().println("<h2>Your Messages</h2>");
+            <body>
 
-        response.getWriter().println("<p>Message 1: Welcome to our application!</p>");
-        response.getWriter().println("<p>Message 2: Jenkins deployment successful.</p>");
-        response.getWriter().println("<p>Message 3: Your application is running on Tomcat.</p>");
+                <h1>Your Messages</h1>
 
-        response.getWriter().println("<br><a href='logout'>Logout</a>");
+                <p>Message 1: Welcome to our application!</p>
 
-        response.getWriter().println("</body>");
-        response.getWriter().println("</html>");
+                <p>Message 2: Jenkins deployment successful.</p>
+
+                <p>Message 3: Your application is running on Tomcat.</p>
+
+                <a href="dashboard">Back to Dashboard</a>
+
+            </body>
+            </html>
+            """);
     }
 }
